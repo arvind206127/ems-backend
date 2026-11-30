@@ -2,10 +2,12 @@
   "name": "ems",
   "version": "1.0.0",
   "description": "Employment Management System",
-  "main": "index.js",
+  "main": "server.js",
   "scripts": {
     "start": "node server.js",
     "dev": "nodemon server.js",
+    "build": "echo Backend build ready",
+    "seed": "node database/seed.js",
     "server": "nodemon backend/server.js",
     "client": "cd frontend && npm run dev",
     "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
